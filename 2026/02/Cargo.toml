@@ -1,0 +1,12 @@
+[package]
+name = "aoc2026_2"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "answer1"
+path = "answer1.rs"
+
+[[bin]]
+name = "answer2"
+path = "answer2.rs"
